@@ -1,6 +1,6 @@
 # Plugin Usage
 
-- [Processing Algorithms](processing_algorithms/processing_overview.md)
+- [Processing Algorithms](https://github.com/Merydian/orstools-wiki-test/wiki/processing_overview)
 
 ## Main Plugin
 

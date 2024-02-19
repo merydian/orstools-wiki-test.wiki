@@ -2,7 +2,7 @@
 
 - [Installation, Setup](https://github.com/GIScience/orstools-qgis-plugin/wiki/ORS-Tools-Help)
 
-- [Usage](usage.md)
+- [Usage](https://github.com/Merydian/orstools-wiki-test/wiki/usage)
 
 - [Forum](https://ask.openrouteservice.org/c/sdks/qgis) for more general questions
 
