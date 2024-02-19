@@ -15,7 +15,7 @@
 
 ## Isochrones
 - [Isochrones from Point](https://github.com/Merydian/orstools-wiki-test/wiki/isochrones_from_point)
-<img src="img/directions_from_points_2_layers_preview.png" alt="Toolbox">
+<img src="img/isochrones_from_point_preview.png" alt="Toolbox">
 <img src="img/isochrones_from_point_toolbox.png" alt="Toolbox">
 
 - [Isochrones from Point-Layer](https://github.com/Merydian/orstools-wiki-test/wiki/isochrones_from_layer)
