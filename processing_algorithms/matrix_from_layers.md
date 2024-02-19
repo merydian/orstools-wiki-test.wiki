@@ -1,6 +1,8 @@
 # Matrix from Layers
 This algorithm returns a duration and distance matrix for multiple source and destination points.
 
+<img src="../img/static/matrix_from_layers_toolbox.png" alt="Toolbox">
+
 ## Parameters
 
 ### Provider
