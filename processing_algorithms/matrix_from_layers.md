@@ -1,7 +1,7 @@
 # Matrix from Layers
 This algorithm returns a duration and distance matrix for multiple source and destination points.
 
-<img src="../img/static/https://github.com/Merydian/orstools-wiki-test/tree/main/img.png" alt="Toolbox">
+<img src="img/matrix_from_layers.png" alt="Toolbox">
 
 ## Parameters
 
