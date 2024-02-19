@@ -1,7 +1,7 @@
 # Directions from 2 Point-Layers
 This algorithm calculates optimal routes for multiple start and end points based on the input files.
 
-<img src="../img/static/directions_frompoints_2_layers_toolbox.png" alt="Toolbox">
+https://github.com/Merydian/orstools-wiki-test/tree/main/img
 
 ## Parameters
 

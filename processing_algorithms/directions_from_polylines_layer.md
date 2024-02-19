@@ -1,7 +1,7 @@
 # Directions from 1 Polyline-Layer
 This algorithm calculates least-cost routes for multiple waypoints along one or multiple LineString(s).
 
-<img src="../img/static/directions_from_polylines_layer_toolbox.png" alt="Toolbox">
+https://github.com/Merydian/orstools-wiki-test/tree/main/img
 
 ## Parameters
 
