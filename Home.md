@@ -7,15 +7,17 @@ Welcome to the GitHub wiki for the ORStools QGIS plugin! Here, you'll find every
 
 3. **[Processing Algorithms](https://github.com/Merydian/orstools-wiki-test/wiki/processing_overview)**: Explore in-depth guides on using the processing algorithms provided by the ORStools plugin, enabling you to perform advanced spatial analyses with ease.
 
-4. **[Forum](https://ask.openrouteservice.org/c/sdks/qgis) for more general questions**: Connect with fellow users, share your experiences, and seek assistance by accessing our dedicated forum for Openrouteservice discussions.
+4. **[Developer Information](https://ask.openrouteservice.org/c/sdks/qgis) for more general questions**: Get detailed instructions on setting up your development environment for ORStools QGIS plugin.
 
-5. **[Issue tracker](https://github.com/GIScience/orstools-qgis-plugin/issues)**: Report any bugs, suggest improvements, or track ongoing issues through our issue tracker to ensure a smooth user experience.
+5. **[Forum](https://ask.openrouteservice.org/c/sdks/qgis) for more general questions**: Connect with fellow users, share your experiences, and seek assistance by accessing our dedicated forum for Openrouteservice discussions.
 
-6. **[OSM tags](https://giscience.github.io/openrouteservice/documentation/Tag-Filtering.md)**: Gain insights into the OpenStreetMap tags utilized by the Openrouteservice to customize routing profiles according to your specific requirements.
+6. **[Issue tracker](https://github.com/GIScience/orstools-qgis-plugin/issues)**: Report any bugs, suggest improvements, or track ongoing issues through our issue tracker to ensure a smooth user experience.
 
-7. **[ORS interactive documentation](https://openrouteservice.org/dev/#/api-docs)**: Access interactive documentation resources to better understand the capabilities and functionalities of the openrouteservice API integrated into the ORStools plugin.
+7. **[OSM tags](https://giscience.github.io/openrouteservice/documentation/Tag-Filtering.md)**: Gain insights into the OpenStreetMap tags utilized by the Openrouteservice to customize routing profiles according to your specific requirements.
 
-8. **[ORS restrictions](https://openrouteservice.org/restrictions/)**: Stay informed about any restrictions or limitations associated with the openrouteservice API, ensuring accurate planning and analysis within QGIS.
+8. **[ORS interactive documentation](https://openrouteservice.org/dev/#/api-docs)**: Access interactive documentation resources to better understand the capabilities and functionalities of the openrouteservice API integrated into the ORStools plugin.
+
+9. **[ORS restrictions](https://openrouteservice.org/restrictions/)**: Stay informed about any restrictions or limitations associated with the openrouteservice API, ensuring accurate planning and analysis within QGIS.
 
 Explore each section to enhance your understanding and proficiency with the ORStools QGIS plugin. Should you have any questions or require assistance, our community and support channels are here to help. 
 
