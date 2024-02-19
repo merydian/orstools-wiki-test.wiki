@@ -5,7 +5,7 @@ Welcome to the GitHub wiki for the ORStools QGIS plugin! Here, you'll find every
 
 2. **[Usage](https://github.com/Merydian/orstools-wiki-test/wiki/usage)**: Learn how to efficiently utilize the main features and functionalities of the ORStools plugin to streamline your workflow within QGIS.
 
-3. **Processing Algorithm Usage**: Explore in-depth guides on using the processing algorithms provided by the ORStools plugin, enabling you to perform advanced spatial analyses with ease.
+3. **[Processing Algorithms](https://github.com/Merydian/orstools-wiki-test/wiki/processing_overview)**: Explore in-depth guides on using the processing algorithms provided by the ORStools plugin, enabling you to perform advanced spatial analyses with ease.
 
 4. **[Forum](https://ask.openrouteservice.org/c/sdks/qgis) for more general questions**: Connect with fellow users, share your experiences, and seek assistance by accessing our dedicated forum for Openrouteservice discussions.
 
