@@ -2,7 +2,7 @@
 
 ## Directions
 - [Directions from 1 Point-Layer](https://github.com/Merydian/orstools-wiki-test/wiki/directions_from_points_1_layer)
-<img src="https://github.com/Merydian/orstools-wiki-test/tree/main/img/directions_from_points_1_layer_toolbox.png" alt="Toolbox">
+<img src="img/directions_from_points_1_layer_toolbox.png" alt="Toolbox">
 
 - [Directions from 1 Polyline-Layer](https://github.com/Merydian/orstools-wiki-test/wiki/directions_from_polylines_layer)
 <img src="https://github.com/Merydian/orstools-wiki-test/tree/main/img/directions_from_polylines_layer_toolbox.png" alt="Toolbox">
