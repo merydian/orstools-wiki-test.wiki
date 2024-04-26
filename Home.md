@@ -13,7 +13,7 @@ Welcome to the GitHub wiki for the ORStools QGIS plugin! Here, you'll find every
 
 6. **[Issue tracker](https://github.com/GIScience/orstools-qgis-plugin/issues)**: For advanced users: report any bugs, suggest improvements, or track ongoing issues through our issue tracker to ensure a smooth user experience.
 
-7. **[OSM tags](https://giscience.github.io/openrouteservice/documentation/Tag-Filtering.md)**: Gain insights into the OpenStreetMap tags utilized by the Openrouteservice to customize routing profiles according to your specific requirements.
+7. **[OSM tags](https://giscience.github.io/openrouteservice/technical-details/tag-filtering#tag-filtering)**: Gain insights into the OpenStreetMap tags utilized by the Openrouteservice to customize routing profiles according to your specific requirements.
 
 8. **[ORS interactive documentation](https://openrouteservice.org/dev/#/api-docs)**: Access interactive documentation resources to better understand the capabilities and functionalities of the openrouteservice API integrated into the ORStools plugin.
 
